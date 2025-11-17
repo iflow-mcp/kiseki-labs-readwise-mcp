@@ -1,5 +1,5 @@
 [project]
-name = "kiseki-labs-readwise-mcp"
+name = "iflow-mcp_kiseki-labs-readwise-mcp"
 version = "0.1.0"
 description = "MCP Server for Readwise"
 readme = "README.md"

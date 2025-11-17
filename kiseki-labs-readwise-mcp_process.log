@@ -1,0 +1,9 @@
+[2025-11-17 11:44:30] [SUCCESS] 获取项目信息: GitHub URL=https://github.com/kiseki-technologies/kiseki-labs-readwise-mcp, 项目名称=kiseki-labs-readwise-mcp
+[2025-11-17 11:44:45] [IN_PROGRESS] 阅读代码: 正在分析项目结构和配置文件
+[2025-11-17 11:45:00] [SUCCESS] 阅读代码: 项目类型=Python(FastMCP), 原始包名=kiseki-labs-readwise-mcp, 工具数量=4
+[2025-11-17 11:45:15] [SUCCESS] 修改配置文件: 已将包名从kiseki-labs-readwise-mcp改为iflow-mcp_kiseki-labs-readwise-mcp
+[2025-11-17 11:45:20] [IN_PROGRESS] 构建项目: 开始执行uv build
+[2025-11-17 11:45:45] [SUCCESS] 构建项目: 构建成功，生成了dist/iflow_mcp_kiseki_labs_readwise_mcp-0.1.0-py3-none-any.whl
+[2025-11-17 11:45:50] [IN_PROGRESS] 本地测试: 开始安装依赖并测试
+[2025-11-17 11:46:47] [SUCCESS] 本地测试: 测试通过，成功获取到4个工具(find_readwise_documents_by_names, list_readwise_documents_by_filters, get_readwise_highlights_by_document_ids, get_readwise_highlights_by_filters)
+[2025-11-17 11:46:50] [IN_PROGRESS] 推送iflow分支: 开始创建并推送iflow分支
